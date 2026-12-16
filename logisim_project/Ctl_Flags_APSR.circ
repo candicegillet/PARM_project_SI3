@@ -264,6 +264,9 @@ end type_architecture;
       <a name="appearance" val="classic"/>
       <a name="label" val="Clk"/>
     </comp>
+    <comp lib="0" loc="(660,310)" name="Constant">
+      <a name="facing" val="south"/>
+    </comp>
     <comp lib="0" loc="(670,270)" name="Splitter">
       <a name="appear" val="right"/>
       <a name="facing" val="west"/>
@@ -272,7 +275,7 @@ end type_architecture;
     </comp>
     <comp lib="0" loc="(690,390)" name="Pin">
       <a name="appearance" val="classic"/>
-      <a name="label" val="Rst"/>
+      <a name="label" val="Reset"/>
     </comp>
     <comp lib="0" loc="(780,170)" name="Tunnel">
       <a name="facing" val="east"/>
@@ -378,6 +381,7 @@ end type_architecture;
     <wire from="(650,200)" to="(650,230)"/>
     <wire from="(650,260)" to="(650,290)"/>
     <wire from="(650,330)" to="(670,330)"/>
+    <wire from="(660,310)" to="(670,310)"/>
     <wire from="(670,270)" to="(670,290)"/>
     <wire from="(690,390)" to="(700,390)"/>
     <wire from="(700,350)" to="(700,390)"/>
