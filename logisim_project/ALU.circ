@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<project source="4.0.0" version="1.0">
-  This file is intended to be loaded by Logisim-evolution v4.0.0(https://github.com/logisim-evolution/).
+<project source="5.1.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.1.0(https://github.com/logisim-evolution/).
 
   <lib desc="#Wiring" name="0">
     <tool name="Splitter">
@@ -63,9 +63,10 @@
       <a name="width" val="5"/>
     </tool>
   </lib>
-  <lib desc="#Memory" name="4"/>
-  <lib desc="#I/O" name="5"/>
-  <lib desc="#Base" name="6">
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#Base" name="7">
     <tool name="Text Tool">
       <a name="font" val="SansSerif plain 12"/>
     </tool>
@@ -79,13 +80,13 @@
   <mappings/>
   <toolbar>
     <sep/>
-    <tool lib="6" name="Poke Tool"/>
-    <tool lib="6" name="Edit Tool"/>
-    <tool lib="6" name="Wiring Tool"/>
-    <tool lib="6" name="Text Tool">
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool">
       <a name="font" val="SansSerif plain 12"/>
     </tool>
-    <tool lib="6" name="Menu Tool"/>
+    <tool name="Menu Tool"/>
   </toolbar>
   <circuit name="ALU">
     <a name="appearance" val="custom"/>
@@ -180,7 +181,7 @@
     </comp>
     <comp lib="0" loc="(1030,630)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="SBC"/>
+      <a name="label" val="AND_TST"/>
       <a name="labelfont" val="SansSerif plain 10"/>
       <a name="width" val="32"/>
     </comp>
@@ -361,11 +362,11 @@
       <a name="width" val="32"/>
     </comp>
     <comp lib="0" loc="(1200,1180)" name="Tunnel">
-      <a name="label" val="C_LSL"/>
+      <a name="label" val="C_RIGHT"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
     <comp lib="0" loc="(1230,1360)" name="Tunnel">
-      <a name="label" val="C_RIGHT"/>
+      <a name="label" val="C_LSL"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
     <comp lib="0" loc="(1230,800)" name="Tunnel">
@@ -599,7 +600,7 @@
     </comp>
     <comp lib="0" loc="(1600,120)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="A31"/>
+      <a name="label" val="B31"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
     <comp lib="0" loc="(1600,60)" name="Tunnel">
@@ -619,7 +620,7 @@
     </comp>
     <comp lib="0" loc="(1610,220)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="B31"/>
+      <a name="label" val="A31"/>
       <a name="labelfont" val="SansSerif plain 10"/>
     </comp>
     <comp lib="0" loc="(1610,260)" name="Tunnel">
@@ -1050,7 +1051,7 @@
     </comp>
     <comp lib="0" loc="(820,1580)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="B"/>
+      <a name="label" val="A"/>
       <a name="labelfont" val="SansSerif plain 10"/>
       <a name="width" val="32"/>
     </comp>
@@ -1133,7 +1134,7 @@
     </comp>
     <comp lib="0" loc="(980,1000)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="B"/>
+      <a name="label" val="A"/>
       <a name="labelfont" val="SansSerif plain 10"/>
       <a name="width" val="32"/>
     </comp>
@@ -1148,7 +1149,7 @@
     </comp>
     <comp lib="0" loc="(980,980)" name="Tunnel">
       <a name="facing" val="east"/>
-      <a name="label" val="A"/>
+      <a name="label" val="B"/>
       <a name="labelfont" val="SansSerif plain 10"/>
       <a name="width" val="32"/>
     </comp>
@@ -1323,11 +1324,11 @@
     <comp lib="3" loc="(890,1570)" name="Subtractor">
       <a name="width" val="32"/>
     </comp>
-    <comp lib="6" loc="(160,1290)" name="Text">
+    <comp lib="7" loc="(160,1290)" name="Text">
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Note 2: assume that shift &gt; 0 for LSL and LSR"/>
     </comp>
-    <comp lib="6" loc="(85,1260)" name="Text">
+    <comp lib="7" loc="(85,1260)" name="Text">
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Note: for ROR, C = N"/>
     </comp>
