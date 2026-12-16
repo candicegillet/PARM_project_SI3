@@ -1,0 +1,41 @@
+# Vecteur de test pour le bloc Shift, add, sub, mov (combinatoire)
+# 'x' = sortie non utilisée pour cette instruction (cf. Remarque 2, section 6.3.2.1)
+Instruction[16] Enable[1] ALU_Opcode[4] Rm[3] Rn[3] Rd[3] Flags_Update_Mask[4] Carry[1] Imm32_Enable[1] Imm5[5] Imm32[32]
+
+# 1. Enable = 0 : toutes les sorties forcées à 0
+0xFFFF 0 0000 000 000 000 0000 0 0 00000 0x00000000
+0x1889 0 0000 000 000 000 0000 0 0 00000 0x00000000
+
+# 2. LSL (imm5) : 00000 imm5(00101) Rn(010) Rd(001) = 0x0151
+0x0151 1 0010 xxx 010 001 1110 x x 00101 xxxxxxxx
+
+# 3. LSR (imm5) : 00001 imm5(10000) Rn(111) Rd(011) = 0x0C3B
+0x0C3B 1 0011 xxx 111 011 1110 x x 10000 xxxxxxxx
+
+# 4. ASR (imm5) : 00010 imm5(00011) Rn(100) Rd(101) = 0x10E5
+0x10E5 1 0100 xxx 100 101 1110 x x 00011 xxxxxxxx
+
+# 5. ADD (reg) : 0001100 Rm(010) Rn(001) Rd(001) = 0x1889
+0x1889 1 0101 010 001 001 1111 0 0 xxxxx xxxxxxxx
+
+# 6. SUB (reg) : 0001101 Rm(110) Rn(011) Rd(100) = 0x1B9C
+0x1B9C 1 0110 110 011 100 1111 1 0 xxxxx xxxxxxxx
+
+# 7. ADD (imm3) : 0001110 imm3(101) Rn(010) Rd(000) = 0x1D50
+0x1D50 1 0101 xxx 010 000 1111 0 1 xxxxx 0x00000005
+
+# 8. SUB (imm3) : 0001111 imm3(111) Rn(101) Rd(110) = 0x1FEE
+0x1FEE 1 0110 xxx 101 110 1111 1 1 xxxxx 0x00000007
+
+# 9. MOV (imm8) : 00100 Rd(011) imm8(0x42) = 0x2342
+# Note : ALU_Opcode et Imm32 laissés en 'x' car l'implémentation peut utiliser RSB (-imm8) ou MVN (~imm8)
+0x2342 1 xxxx xxx xxx 011 1100 x 1 xxxxx xxxxxxxx
+
+# 10. CMP (imm8) : 00101 Rn(100) imm8(0xFF) = 0x2CFF
+0x2CFF 1 1010 xxx 100 100 1111 x 1 xxxxx 0x000000FF
+
+# 11. ADD (imm8) : 00110 Rdn(001) imm8(0x0A) = 0x310A
+0x310A 1 0101 xxx 001 001 1111 0 1 xxxxx 0x0000000A
+
+# 12. SUB (imm8) : 00111 Rdn(111) imm8(0x1F) = 0x3F1F
+0x3F1F 1 0110 xxx 111 111 1111 1 1 xxxxx 0x0000001F

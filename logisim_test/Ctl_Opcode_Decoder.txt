@@ -1,0 +1,44 @@
+# Vecteur de test pour le Décodeur d'instruction (Opcode Decoder - combinatoire)
+# Opcode = 6 bits de poids fort de l'instruction (bits 15 à 10)
+Opcode[6] Shift[1] Data_Processing[1] Load_Store[1] SP_Address[1] Branch[1]
+
+# 1. Shift, add, sub, mov : 00xxxx
+000000 1 0 0 0 0
+000001 1 0 0 0 0
+000010 1 0 0 0 0
+000100 1 0 0 0 0
+000110 1 0 0 0 0
+000111 1 0 0 0 0
+001000 1 0 0 0 0
+001010 1 0 0 0 0
+001100 1 0 0 0 0
+001111 1 0 0 0 0
+
+# 2. Data Processing : 010000
+010000 0 1 0 0 0
+
+# 3. Load/Store (STR = 10010x, LDR = 10011x) : 1001xx
+100100 0 0 1 0 0
+100101 0 0 1 0 0
+100110 0 0 1 0 0
+100111 0 0 1 0 0
+
+# 4. SP Address (ADD/SUB SP = 101100)
+101100 0 0 0 1 0
+
+# 5. Branch (Conditionnel = 1101xx, Inconditionnel = 11100x)
+110100 0 0 0 0 1
+110101 0 0 0 0 1
+110110 0 0 0 0 1
+110111 0 0 0 0 1
+111000 0 0 0 0 1
+111001 0 0 0 0 1
+
+# 6. Opcodes non utilisés (toutes les sorties à 0)
+010001 0 0 0 0 0
+011111 0 0 0 0 0
+100000 0 0 0 0 0
+101000 0 0 0 0 0
+110000 0 0 0 0 0
+111010 0 0 0 0 0
+111111 0 0 0 0 0
