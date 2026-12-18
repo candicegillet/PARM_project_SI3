@@ -186,7 +186,12 @@ end type_architecture;
       <circ-port dir="out" pin="600,290" x="270" y="80"/>
       <circ-port dir="out" pin="690,400" x="270" y="110"/>
     </appear>
-    <comp lib="0" loc="(140,120)" name="Tunnel">
+    <comp lib="0" loc="(110,150)" name="Constant">
+      <a name="facing" val="west"/>
+      <a name="value" val="0x0"/>
+      <a name="width" val="24"/>
+    </comp>
+    <comp lib="0" loc="(120,130)" name="Tunnel">
       <a name="label" val="imm8"/>
       <a name="labelfont" val="SansSerif bold 10"/>
       <a name="width" val="8"/>
@@ -347,47 +352,6 @@ end type_architecture;
       <a name="value" val="0x0"/>
     </comp>
     <comp lib="0" loc="(590,380)" name="Constant"/>
-    <comp lib="0" loc="(60,140)" name="Splitter">
-      <a name="bit1" val="0"/>
-      <a name="bit10" val="2"/>
-      <a name="bit11" val="2"/>
-      <a name="bit12" val="2"/>
-      <a name="bit13" val="2"/>
-      <a name="bit14" val="2"/>
-      <a name="bit15" val="2"/>
-      <a name="bit16" val="2"/>
-      <a name="bit17" val="2"/>
-      <a name="bit18" val="2"/>
-      <a name="bit19" val="2"/>
-      <a name="bit2" val="1"/>
-      <a name="bit20" val="2"/>
-      <a name="bit21" val="2"/>
-      <a name="bit22" val="2"/>
-      <a name="bit23" val="2"/>
-      <a name="bit24" val="2"/>
-      <a name="bit25" val="2"/>
-      <a name="bit26" val="2"/>
-      <a name="bit27" val="2"/>
-      <a name="bit28" val="2"/>
-      <a name="bit29" val="2"/>
-      <a name="bit3" val="1"/>
-      <a name="bit30" val="2"/>
-      <a name="bit31" val="2"/>
-      <a name="bit4" val="1"/>
-      <a name="bit5" val="1"/>
-      <a name="bit6" val="1"/>
-      <a name="bit7" val="1"/>
-      <a name="bit8" val="1"/>
-      <a name="bit9" val="1"/>
-      <a name="fanout" val="3"/>
-      <a name="incoming" val="32"/>
-    </comp>
-    <comp lib="0" loc="(60,150)" name="Tunnel">
-      <a name="facing" val="north"/>
-      <a name="label" val="imm8_32bits"/>
-      <a name="labelfont" val="SansSerif bold 10"/>
-      <a name="width" val="32"/>
-    </comp>
     <comp lib="0" loc="(600,190)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
@@ -426,15 +390,45 @@ end type_architecture;
       <a name="label" val="Load"/>
       <a name="type" val="output"/>
     </comp>
-    <comp lib="0" loc="(90,110)" name="Constant">
-      <a name="facing" val="west"/>
-      <a name="value" val="0x0"/>
-      <a name="width" val="2"/>
+    <comp lib="0" loc="(80,160)" name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit10" val="1"/>
+      <a name="bit11" val="1"/>
+      <a name="bit12" val="1"/>
+      <a name="bit13" val="1"/>
+      <a name="bit14" val="1"/>
+      <a name="bit15" val="1"/>
+      <a name="bit16" val="1"/>
+      <a name="bit17" val="1"/>
+      <a name="bit18" val="1"/>
+      <a name="bit19" val="1"/>
+      <a name="bit2" val="0"/>
+      <a name="bit20" val="1"/>
+      <a name="bit21" val="1"/>
+      <a name="bit22" val="1"/>
+      <a name="bit23" val="1"/>
+      <a name="bit24" val="1"/>
+      <a name="bit25" val="1"/>
+      <a name="bit26" val="1"/>
+      <a name="bit27" val="1"/>
+      <a name="bit28" val="1"/>
+      <a name="bit29" val="1"/>
+      <a name="bit3" val="0"/>
+      <a name="bit30" val="1"/>
+      <a name="bit31" val="1"/>
+      <a name="bit4" val="0"/>
+      <a name="bit5" val="0"/>
+      <a name="bit6" val="0"/>
+      <a name="bit7" val="0"/>
+      <a name="bit8" val="1"/>
+      <a name="bit9" val="1"/>
+      <a name="incoming" val="32"/>
     </comp>
-    <comp lib="0" loc="(90,130)" name="Constant">
-      <a name="facing" val="west"/>
-      <a name="value" val="0x0"/>
-      <a name="width" val="22"/>
+    <comp lib="0" loc="(80,170)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="imm8_32bits"/>
+      <a name="labelfont" val="SansSerif bold 10"/>
+      <a name="width" val="32"/>
     </comp>
     <comp lib="1" loc="(190,320)" name="AND Gate">
       <a name="size" val="30"/>
@@ -474,6 +468,10 @@ end type_architecture;
       <a name="font" val="SansSerif plain 12"/>
       <a name="text" val="Delay load and hold PC for 1 cycle for the RAM to send out requested data "/>
     </comp>
+    <wire from="(100,140)" to="(110,140)"/>
+    <wire from="(100,150)" to="(110,150)"/>
+    <wire from="(110,130)" to="(110,140)"/>
+    <wire from="(110,130)" to="(120,130)"/>
     <wire from="(140,280)" to="(140,310)"/>
     <wire from="(140,280)" to="(220,280)"/>
     <wire from="(140,310)" to="(160,310)"/>
@@ -513,13 +511,10 @@ end type_architecture;
     <wire from="(590,290)" to="(600,290)"/>
     <wire from="(590,360)" to="(610,360)"/>
     <wire from="(590,380)" to="(610,380)"/>
-    <wire from="(60,140)" to="(60,150)"/>
     <wire from="(620,390)" to="(620,400)"/>
     <wire from="(630,430)" to="(630,450)"/>
     <wire from="(640,370)" to="(650,370)"/>
     <wire from="(680,400)" to="(690,400)"/>
-    <wire from="(80,110)" to="(90,110)"/>
-    <wire from="(80,120)" to="(140,120)"/>
-    <wire from="(80,130)" to="(90,130)"/>
+    <wire from="(80,160)" to="(80,170)"/>
   </circuit>
 </project>
